@@ -57,3 +57,17 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+feature/records-transaction-number-ui
+feature/records-logo-and-sidebar
+feature/manager-appointment-ui-restrictions
+feature/hr-appointment-data-page
+feature/dashboard-approval-workflow
+feature/user-management-approval
+fix/sidebar-logo
+fix/manager-row-actions
+fix/records-only-ux
+fix/hr-appointment-label
+chore/add-deped-logo
+chore/cleanup-appointments-controller
